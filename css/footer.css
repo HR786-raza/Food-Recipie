@@ -1,0 +1,26 @@
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    line-height: 1.8;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #fafafa;
+}
+
+footer a {
+    color: #fafafa;
+    margin: 0 5px;
+    text-decoration: none;
+    gap: 10px;
+}
+
+footer a:hover {
+    color: #f75b5b;
+    text-decoration: underline;
+    transition: tranform 0.4s ease;
+}

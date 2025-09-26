@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Food Recipe</title>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <button id="menuToggle">☰</button>
+            <div id="sidebar" class="sidebar">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes List</a></li>
+                    <li class="has-submenu">
+                        <a href="#">Recipes</a>
+                        <ul class="submenu">
+                            <li class="has-sub-submenu">
+                                <a href="#">Breakfast</a>
+                                <ul class="sub-submenu">
+                                    <li><a href="../Details/BreakFast/recipe1.html">Avocado Toast</a></li>
+                                    <li><a href="../Details/BreakFast/recipe2.html">Banana Oat Pancakes</a></li>
+                                    <li><a href="../Details/BreakFast/recipe3.html">Greek Yogurt Parfait</a></li>
+                                    <li><a href="../Details/BreakFast/recipe4.html">Shakshuka</a></li>
+                                    <li><a href="../Details/BreakFast/recipe5.html">Spinach & Feta Egg Muffins</a></li>
+                                    <li><a href="../Details/BreakFast/recipe6.html">Peanut Butter & Banana Smoothie</a></li>
+                                </ul>
+                            </li>
+                            <li class="has-sub-submenu">
+                                <a href="#">Lunch</a>
+                                <ul class="sub-submenu">
+                                    <li><a href="../Details/Lunch/recipe1.html">Grilled Chicken Wrap</a></li>
+                                    <li><a href="../Details/Lunch/recipe2.html">Caprese Pasta Salad</a></li>
+                                    <li><a href="../Details/Lunch/recipe3.html">Vegetable Fried Rice</a></li>
+                                    <li><a href="../Details/Lunch/recipe4.html">Tuna Salad Sandwich</a></li>
+                                    <li><a href="../Details/Lunch/recipe5.html">Chickpea Shawarma Bowl</a></li>
+                                    <li><a href="../Details/Lunch/recipe6.html">Creamy Tomato Basil Soup</a></li>
+                                </ul>
+                            </li>
+                            <li class="has-sub-submenu">
+                                <a href="#">Dinner</a>
+                                <ul class="sub-submenu">
+                                    <li><a href="../Details/Dinner/recipe1.html">Creamy Chicken Alfredo Pasta</a></li>
+                                    <li><a href="../Details/Dinner/recipe2.html">Beef Stir-Fry with Rice</a></li>
+                                    <li><a href="../Details/Dinner/recipe3.html">Baked Lemon Herb Salmon</a></li>
+                                    <li><a href="../Details/Dinner/recipe4.html">Vegetable Lasagna</a></li>
+                                    <li><a href="../Details/Dinner/recipe5.html">Butter Chicken</a></li>
+                                    <li><a href="../Details/Dinner/recipe6.html">Stuffed Bell Peppers</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="logo">
+            <img src="../Images/logo.png" alt="Logo">
+            <h1>RecipeRadar</h1>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <h1>Contact Us</h1>
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required><br>
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required><br>
+            <label>Message:</label>
+            <textarea id="message" rows="6" placeholder="Enter Your Message" required></textarea><br>
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 RecipeRadar. All rights reserved.</p>
+        <p> <strong>Follow us on:</strong>&nbsp;&nbsp;
+            <a href="https://www.youtube.com/">YouTube</a>
+            <a href="https://www.instagram.com/">Facebook</a>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://x.com/">Twitter</a>
+        </p>
+    </footer>
+
+    <script src="../js/contact.js"></script>
+    <script src="../js/toggle.js"></script>
+</body>
+
+</html>
